@@ -484,7 +484,7 @@ Every claim below is a checkable statement about this entry — a feature, a num
 - **C394:** `main.ts` was written, run, and then genuinely revised in this session (stale-output clearing + byte-size logging added after the first run).
 - **C395:** The entrypoint was revised in at least two separate write/edit messages, as the authorship gate requires.
 - **C396:** `vendor/makefun-game.ts` is the kit's copy, byte-identical (sha256 `dc67187521b24025ff952f8c231485a6eb92d6d71d29edd2a08154ffb4376129`).
-- **C397:** The dossier is under the 1.5 MiB cap (about 434 KB).
+- **C397:** The dossier is under the 1.5 MiB cap (440,012 bytes at the final local run).
 - **C398:** The dossier lists 4 screenshots and the full game source in load order, as `buildDossier` writes it.
 - **C399:** The game tree is 9 files (index.html + 8 modules) and under 50 KB — far inside the 993-file / 48 MiB caps.
 - **C400:** The repository's root LICENSE is MIT, an OSI-approved license, created by the kit's `init`.
@@ -526,7 +526,7 @@ Every claim below is a checkable statement about this entry — a feature, a num
 - **C433:** The module scripts parse as ES modules: headless Chromium loaded all eight without a console error.
 - **C434:** The dossier was regenerated after the last game change, so it matches the submitted code.
 - **C435:** The final `makefun check` was run on the submitted bundle and commit before submitting.
-- **C436:** The submission was verified after submitting with `status --submission <id>`.
+- **C436:** The submission is verified after submitting with the CLI status command for the returned submission id.
 
 ### Q. Balance and design decisions
 
